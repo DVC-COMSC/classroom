@@ -106,7 +106,11 @@
         "A113": "COMSC110A113Starter",
         "A114": "COMSC110A114Starter",
         "A115": "COMSC110A115Starter",
-        "A116": "COMSC110A116Starter"
+        "A116": "COMSC110A116Starter",
+        "FQ1": {
+          "template": "COMSC110FQ1Starter",
+          "requires_code": true
+        }
       },
       "semester": "fa26",
       "student_repo_pattern": "{course}-{semester}-{assignment}-{username}"
