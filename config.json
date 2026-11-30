@@ -110,6 +110,10 @@
         "FQ1": {
           "template": "COMSC110FQ1Starter",
           "requires_code": true
+        },
+        "FQ2": {
+          "template": "COMSC110FQ2Starter",
+          "requires_code": true
         }
       },
       "semester": "fa26",
